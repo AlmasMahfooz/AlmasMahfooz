@@ -1,3 +1,14 @@
+Microsoft Dynamics GP & Power Platform freelancer, helping organizations migrate from GP to modern ERP solutions.
+Available for remote, part-time Power Platform roles and GP-to-ERP migration projects.
+
+I can support with:
+
+Dynamics GP assessments and migration planning
+ERP modernization and solution architecture
+Power Platform integrations and workflow automation
+Data migration, reporting, and post-migration support
+Open to collaboration with businesses, implementation partners, and consulting teams.
+
 <table>
   <tr>
     <td align="center" valign="top">
