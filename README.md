@@ -6,7 +6,7 @@ I can support with:
 Dynamics GP assessments and migration planning
 ERP modernization and solution architecture
 Power Platform integrations and workflow automation
-Data migration, reporting, and post-migration support
+Data migration, reporting, and post-migration support <br>
 Open to collaboration with businesses, implementation partners, and consulting teams.
 
 <table>
