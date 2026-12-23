@@ -16,8 +16,7 @@ Data migration, reporting, and post-migration support <br>
 Open to collaboration with businesses, implementation partners, and consulting teams.<br>
 
 ####  Achievements 
-![]("https://github.com/AlmasMahfooz/AlmasMahfooz/blob/main/Images/workingonit.gif")
-
+![](https://github.com/AlmasMahfooz/AlmasMahfooz/blob/main/Images/workingonit.gif)
 
 <table>
   <tr>
