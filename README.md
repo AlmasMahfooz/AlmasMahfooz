@@ -10,7 +10,7 @@
 ![ t ](/Images/pakistanparrot.gif)
 
 <p align="center">
-  <img src="Images/pakistanparrot.gif" width="500" alt="Pakistan Parrot" />
+  <img src="Images/pakistanparrot.gif" width="50" alt="Pakistan Parrot" />
 </p>
 
 
