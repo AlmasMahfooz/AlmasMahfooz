@@ -3,10 +3,6 @@
 </a>
 
 #### About Me. 
-<p align="center">
-  <img src="Images/pakistanparrot.gif" width="50" alt="Pakistan Parrot" />
-</p>
-
 Microsoft Dynamics GP & Power Platform freelancer, helping organizations migrate from GP to modern ERP solutions.
 Available for remote, part-time Power Platform roles and GP-to-ERP migration projects.
 
@@ -53,4 +49,6 @@ Open to collaboration with businesses, implementation partners, and consulting t
 <img src="https://github.com/AlmasMahfooz/AlmasMahfooz/blob/main/Images/gp3.webp" width="120"></p>
 
 <a href="https://stackoverflow.com/users/1312649/almas-mahfooz"><img src="https://stackoverflow.com/users/flair/1312649.png" width="208" height="58" alt="profile for Almas Mahfooz at Stack Overflow, Q&amp;A for professional and enthusiast programmers" title="profile for Almas Mahfooz at Stack Overflow, Q&amp;A for professional and enthusiast programmers"></a><br>
+
+ Got this from https://cultofthepartyparrot.com/ <img src="Images/pakistanparrot.gif" width="50" alt="Pakistan Parrot" />
 
