@@ -17,7 +17,6 @@ Open to collaboration with businesses, implementation partners, and consulting t
 
 ####  Achievements 
 ![](https://github.com/AlmasMahfooz/AlmasMahfooz/blob/main/Images/workingonit.gif)
-
 <table>
   <tr>
     <td align="center" valign="top">
