@@ -2,6 +2,7 @@
   <img src="https://liveflagcounter.com/c/eFMsOPCH.svg" alt="Live Flag Counter" height="24" style="max-width:100%;height:auto">
 </a>
 
+
 #### About Me. 
 Microsoft Dynamics GP & Power Platform freelancer, helping organizations migrate from GP to modern ERP solutions.
 Available for remote, part-time Power Platform roles and GP-to-ERP migration projects.
