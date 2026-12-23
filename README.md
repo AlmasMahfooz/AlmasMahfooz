@@ -14,6 +14,8 @@ Power Platform integrations and workflow automation
 Data migration, reporting, and post-migration support <br>
 Open to collaboration with businesses, implementation partners, and consulting teams.<br>
 
+https://consequencesofintelligence.com/
+
 ####  Achievements 
 ![](https://github.com/AlmasMahfooz/AlmasMahfooz/blob/main/Images/workingonit.gif)
 <table>
