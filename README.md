@@ -2,7 +2,19 @@
   <img src="https://liveflagcounter.com/c/eFMsOPCH.svg" alt="Live Flag Counter" height="24" style="max-width:100%;height:auto">
 </a>
 
+
 #### About Me. 
+<a href="https://github.com/AlmasMahfooz/AlmasMahfooz/blob/main/">
+<img src="https://github.com/AlmasMahfooz/AlmasMahfooz/blob/main/Images/pakistanparrot.gif"></a>
+
+![ t ](/Images/pakistanparrot.gif)
+
+<p align="center">
+  <img src="Images/pakistanparrot.gif" width="500" alt="Pakistan Parrot" />
+</p>
+
+
+
 
 Microsoft Dynamics GP & Power Platform freelancer, helping organizations migrate from GP to modern ERP solutions.
 Available for remote, part-time Power Platform roles and GP-to-ERP migration projects.
