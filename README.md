@@ -35,7 +35,7 @@ Open to collaboration with businesses, implementation partners, and consulting t
   </tr>
 </table>
 
-
+[![almas-mahfooz's Credly carousel card](https://credly-readme-stats.onrender.com/api/carousel?username=almas-mahfooz&theme=vue&hide_border=true&hide_title=true&visible_count=4&badge_size=96&show_issuer=true&interval=5&sort=name&filter_skill=Cyber%2CPurview&max_items=4)](https://www.credly.com/users/almas-mahfooz/badges)
 
 <!-- CREDLY-BADGES:START -->
 ![My Credly badges](./assets/credly-badges.svg)
