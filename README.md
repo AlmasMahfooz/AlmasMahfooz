@@ -6,15 +6,12 @@
 Microsoft Dynamics GP & Power Platform freelancer, helping organizations migrate from GP to modern ERP solutions.
 Available for remote, part-time Power Platform roles and GP-to-ERP migration projects.
 
-I can support with:
-
+### I can support with:
 Dynamics GP assessments and migration planning
 ERP modernization and solution architecture
 Power Platform integrations and workflow automation
 Data migration, reporting, and post-migration support <br>
 Open to collaboration with businesses, implementation partners, and consulting teams.<br>
-
-https://consequencesofintelligence.com/
 
 ####  Achievements 
 ![](https://github.com/AlmasMahfooz/AlmasMahfooz/blob/main/Images/workingonit.gif)
@@ -53,5 +50,5 @@ https://consequencesofintelligence.com/
 
 <a href="https://stackoverflow.com/users/1312649/almas-mahfooz"><img src="https://stackoverflow.com/users/flair/1312649.png" width="208" height="58" alt="profile for Almas Mahfooz at Stack Overflow, Q&amp;A for professional and enthusiast programmers" title="profile for Almas Mahfooz at Stack Overflow, Q&amp;A for professional and enthusiast programmers"></a><br>
 
- Got this from https://cultofthepartyparrot.com/ <img src="Images/pakistanparrot.gif" width="50" alt="Pakistan Parrot" />
+<img src="Images/pakistanparrot.gif" width="50" alt="[Pakistan Parrot](https://cultofthepartyparrot.com)" />
 
